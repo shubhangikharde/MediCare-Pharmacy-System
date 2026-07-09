@@ -116,7 +116,7 @@ MediCare Pharmacy System provides an efficient digital solution for managing pha
 ## 👨‍💻 Author
 
 **Shubhangi Kharde**
-🎓 Bachelor of Computer Applications (BCA)
+
 🎓 Bachelor of Computer Applications (BCA)
 
 💻 Passionate about Python, Flask, Full Stack Web Development, Database Management, and building real-world web applications.
